@@ -1,0 +1,38 @@
+# Python cache and local environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# PyInstaller output
+build/
+dist/
+*.spec
+
+# Local BAA-AM account state and recovery data
+profiles/
+backups/
+config.json
+sfcl
+sfcl-*
+
+# Local logs and scratch files
+*.log
+*.tmp
+*.bak
+
+# Editor and OS noise
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local test and coverage output
+.pytest_cache/
+.coverage
+htmlcov/
