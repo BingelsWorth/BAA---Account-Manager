@@ -12,11 +12,10 @@ C:\Games\AAClassic\sfcl
 
 It does not modify game files, patches, shaders, `game_pak`, `bin32`, or Documents settings.
 
-## Important
-
-BAA-AM does not enable dual boxing or running multiple accounts at the same time. It is only an account switcher for people who share one computer.
-
-Using alternate accounts or dual-boxing may violate ArcheAge Classic's terms and conditions and could get your account banned. Use the official launcher and follow the game's rules.
+> [!IMPORTANT]
+> BAA-AM does not enable dual boxing or running multiple accounts at the same time. It is only an account switcher for people who share one computer.
+>
+> Using alternate accounts or dual-boxing may violate ArcheAge Classic's terms and conditions and could get your account banned. Use the official launcher and follow the game's rules.
 
 ## Screenshot
 
